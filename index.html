@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2332d4">
+  <meta name="description" content="Wycliff Mutua is a full-stack developer and UI/UX designer in Kenya. He builds web applications with React, Next.js and TypeScript, designs interfaces, and supports CRM, ERP and IT systems.">
+  <title>Wycliff Mutua | Full-Stack Developer &amp; UI/UX Designer</title>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to the work</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Wycliff Mutua, back to top">Wycliff Mutua</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-cta" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Full-stack developer and UI/UX designer in Kenya.</h1>
+          <p class="hero-lede">I’m Wycliff. I build web applications with React, Next.js and TypeScript, design the interfaces, and code responsive HTML email. I also support the CRM, ERP and IT systems that businesses run on.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#work">See the work</a>
+            <a class="btn btn-outline-light" href="mailto:wycliffemutua8463@gmail.com">Email me</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Two email templates I designed and coded">
+          <a class="inbox hero-frame hero-frame-a" href="#petal-gloss">
+            <span class="inbox-bar"><span class="avatar avatar-pink" aria-hidden="true">P</span><span>Petal &amp; Gloss<small>Featured holiday favourites</small></span></span>
+            <img src="images/petal-gloss.png" width="404" height="600" alt="Petal and Gloss holiday email with a pink Shop Holiday Deals button and five lip-care products in rounded cards">
+          </a>
+          <a class="inbox hero-frame hero-frame-b" href="#cask-glass">
+            <span class="inbox-bar"><span class="avatar avatar-wine" aria-hidden="true">C</span><span>Cask &amp; Glass<small>Autumn Harvest Collection</small></span></span>
+            <img src="images/cask-glass.png" width="401" height="599" alt="Cask and Glass fine wines email with an Autumn Harvest Collection heading and three wine product descriptions">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="work-title">Selected work</h2>
+          <p>Web apps and email templates I’ve designed and built. Each one links to the live version.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">All work</button>
+          <button type="button" class="filter" data-filter="web" aria-pressed="false">Web apps</button>
+          <button type="button" class="filter" data-filter="email" aria-pressed="false">Email design</button>
+        </div>
+        <p class="sr-only" id="filter-status" aria-live="polite"></p>
+
+        <div class="projects">
+
+          <article class="project" id="neuratech" data-type="web" style="--stage:#d9d3fb">
+            <div class="project-copy">
+              <h3>NeuraTech</h3>
+              <p class="project-lede">An e-commerce order management system with real-time order tracking, automated payment processing, instant receipts and email notifications, plus a responsive storefront.</p>
+              <dl class="facts">
+                <div><dt>Type</dt><dd>E-commerce order management system</dd></div>
+                <div><dt>Built with</dt><dd>Next.js, TypeScript, Clerk, Convex, M-Pesa</dd></div>
+              </dl>
+              <a class="btn btn-solid" href="https://wycliffmutua.github.io/neuratech/" target="_blank" rel="noreferrer">Visit the live store <svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3 4 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <a class="stage is-browser" href="https://wycliffmutua.github.io/neuratech/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+              <span class="browser">
+                <span class="browser-bar"><i></i><i></i><i></i><span>wycliffmutua.github.io/neuratech</span></span>
+                <img src="images/neuratech.jpg" width="1400" height="643" loading="lazy" alt="">
+              </span>
+            </a>
+          </article>
+
+          <article class="project" id="petal-gloss" data-type="email" style="--stage:#ffd3e1">
+            <div class="project-copy">
+              <h3>Petal &amp; Gloss</h3>
+              <p class="project-lede">A holiday email for a natural lip care brand. Warm pink and rose-gold colours, festive badges, and a layout that stays intact in desktop Outlook.</p>
+              <dl class="facts">
+                <div><dt>Type</dt><dd>Responsive HTML email</dd></div>
+                <div><dt>Built with</dt><dd>HTML, CSS, Outlook VML</dd></div>
+              </dl>
+              <a class="btn btn-solid" href="https://wycliffmutua.github.io/Petal-Gloss/" target="_blank" rel="noreferrer">View the live email <svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3 4 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <a class="stage is-email" href="https://wycliffmutua.github.io/Petal-Gloss/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+              <span class="inbox">
+                <span class="inbox-bar"><span class="avatar avatar-pink" aria-hidden="true">P</span><span>Petal &amp; Gloss<small>Featured holiday favourites</small></span></span>
+                <img src="images/petal-gloss.png" width="404" height="600" loading="lazy" alt="">
+              </span>
+            </a>
+          </article>
+
+          <article class="project" id="cask-glass" data-type="email" style="--stage:#4a1626">
+            <div class="project-copy">
+              <h3>Cask &amp; Glass</h3>
+              <p class="project-lede">A seasonal email for a fine wine seller. Mailchimp edit tags let the team change copy and images without touching the code.</p>
+              <dl class="facts">
+                <div><dt>Type</dt><dd>Responsive HTML email</dd></div>
+                <div><dt>Built with</dt><dd>HTML, CSS, Mailchimp mc:edit tags, Outlook VML</dd></div>
+              </dl>
+              <a class="btn btn-solid" href="https://wycliffmutua.github.io/Cask-Glass/" target="_blank" rel="noreferrer">View the live email <svg class="ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3 4 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <a class="stage is-email" href="https://wycliffmutua.github.io/Cask-Glass/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+              <span class="inbox">
+                <span class="inbox-bar"><span class="avatar avatar-wine" aria-hidden="true">C</span><span>Cask &amp; Glass<small>Autumn Harvest Collection</small></span></span>
+                <img src="images/cask-glass.png" width="401" height="599" loading="lazy" alt="">
+              </span>
+            </a>
+          </article>
+
+          <article class="project" id="todo" data-type="web" style="--stage:#cfe3f2">
+            <div class="project-copy">
+              <h3>To-do list app</h3>
+              <p class="project-lede">A daily planner where you add tasks, search them, mark them done and clear what’s finished. Your list stays in the browser between visits.</p>
+              <dl class="facts">
+                <div><dt>Type</dt><dd>Interactive web app</dd></div>
+                <div><dt>Built with</dt><dd>JavaScript, CSS, local storage</dd></div>
+              </dl>
+              <a class="btn btn-solid" href="projects/todo/index.html">Try the app</a>
+            </div>
+            <a class="stage is-browser is-fit" href="projects/todo/index.html" tabindex="-1" aria-hidden="true">
+              <span class="browser">
+                <span class="browser-bar"><i></i><i></i><i></i><span>To-do list</span></span>
+                <img src="images/todo-app.jpg" width="1200" height="747" loading="lazy" alt="">
+              </span>
+            </a>
+          </article>
+
+        </div>
+
+        <p class="more-work">There’s more code on <a href="https://github.com/wycliffmutua" target="_blank" rel="noreferrer">my GitHub profile</a>.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-white" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="services-title">What I can do for you</h2>
+          <p>From building your online presence to supporting the systems behind your work, I bring practical skills and a thoughtful approach.</p>
+        </div>
+        <ul class="services">
+          <li>
+            <h3>Full-stack development</h3>
+            <p>Responsive applications and frontend-to-backend integrations built around your goals.</p>
+            <p class="tools">React, Next.js, TypeScript, JavaScript, Node.js, PHP, Java, C++, SQL, REST APIs</p>
+          </li>
+          <li>
+            <h3>Portfolio websites</h3>
+            <p>Personal portfolios and websites that help professionals and businesses present their work online.</p>
+            <p class="tools">HTML5, CSS3, WordPress, Supabase, Railway, GitHub Pages</p>
+          </li>
+          <li>
+            <h3>UI/UX design</h3>
+            <p>Interfaces planned around how people use them: a clear focal point, readable type, and layouts that hold up on a phone.</p>
+            <p class="tools">Layout, typography, colour, responsive design</p>
+          </li>
+          <li>
+            <h3>HTML email design</h3>
+            <p>Campaign emails that hold up across email clients, including desktop Outlook, with editable regions so your team can update them without code.</p>
+            <p class="tools">HTML, CSS, VML, Mailchimp</p>
+          </li>
+          <li>
+            <h3>AI and automation</h3>
+            <p>AI-assisted coding, prompt refinement, output evaluation, debugging, and practical workflow automation.</p>
+            <p class="tools">AI evaluation, prompt development, Azure OpenAI, RAG, automation</p>
+          </li>
+          <li>
+            <h3>IT and business systems</h3>
+            <p>Technical support, troubleshooting, and configuration across IT environments, CRM and ERP workflows.</p>
+            <p class="tools">Odoo, CRM and ERP, Linux (Ubuntu), TCP/IP and DNS, Microsoft Entra ID</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <figure class="portrait">
+          <img src="images/wycliff.jpg" width="700" height="875" loading="lazy" alt="Wycliff Mutua standing on steps outside a building, wearing a cream sweater and jeans">
+        </figure>
+        <div class="about-copy">
+          <h2 id="about-title">I care about how things look and how they run.</h2>
+          <p>I’m an ICT professional in Kenya with hands-on experience in full-stack web development, IT support, business systems and AI-assisted development. I like work where the build and the design have to agree: a store that loads quickly and reads clearly, or an email that survives Outlook.</p>
+          <p>I build and support web applications with JavaScript, TypeScript, PHP, Java, Python, SQL, Supabase and WordPress, and deploy them on platforms such as Railway and Vercel. I’ve supported CRM, Odoo and ERP processes through configuration, troubleshooting and user support, and I work on AI training and evaluation, reviewing AI-generated output for accuracy and quality.</p>
+          <dl class="about-facts">
+            <div><dt>Based in</dt><dd>Kenya</dd></div>
+            <div><dt>Education</dt><dd>Diploma in ICT, Machakos University</dd></div>
+            <div><dt>Outside work</dt><dd>Photography and videography</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-white" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="experience-title">Experience and education</h2>
+          <p>Two industrial attachments supporting software and business systems, and my diploma in ICT.</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="when"><time datetime="2023-01">Jan</time> to <time datetime="2023-04">Apr 2023</time><span>Kenya</span></div>
+            <div class="what">
+              <h3>Industrial attachment, Cyfras Technologies</h3>
+              <p>Gained practical exposure to how software and business systems support day-to-day organisational processes.</p>
+              <ul>
+                <li>Assisted with software development and technical research, contributing to the development and improvement of software solutions.</li>
+                <li>Supported CRM system setup, configuration and management, helping maintain systems used for business operations.</li>
+                <li>Investigated and resolved software issues using structured troubleshooting.</li>
+                <li>Assisted with system improvements and configuration based on operational requirements.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when"><time datetime="2021-01">Jan</time> to <time datetime="2021-04">Apr 2021</time><span>Kenya</span></div>
+            <div class="what">
+              <h3>Industrial attachment, Bureau-Mate Solutions</h3>
+              <ul>
+                <li>Assisted with the maintenance and configuration of IT hardware and software.</li>
+                <li>Provided technical support to users and helped diagnose and resolve system-related issues.</li>
+                <li>Supported server functionality and system maintenance.</li>
+                <li>Assisted with antivirus and basic security maintenance.</li>
+                <li>Supported multimedia and live-streaming setups for organisational activities.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when"><time datetime="2020">2020</time> to <time datetime="2024">2024</time><span>Kenya</span></div>
+            <div class="what">
+              <h3>Diploma in Information Communication Technology, Machakos University</h3>
+            </div>
+          </li>
+          <li>
+            <div class="when"><time datetime="2015">2015</time> to <time datetime="2018">2018</time><span>Kenya</span></div>
+            <div class="what">
+              <h3>KCSE, Kaithiani Boys High School</h3>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Have a project in mind?</h2>
+        <p class="contact-lede">Tell me what you need built, designed or fixed. I’ll reply by email.</p>
+        <a class="contact-mail" href="mailto:wycliffemutua8463@gmail.com">wycliffemutua8463@gmail.com</a>
+        <p class="contact-phone">Or call <a href="tel:+254720518836">+254 720 518 836</a></p>
+
+        <footer class="site-footer">
+          <p>© <span id="year">2026</span> Wycliff Mutua. Based in Kenya.</p>
+          <ul>
+            <li><a href="https://github.com/wycliffmutua" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/wycliff-mutua-29216923b" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:wycliffemutua8463@gmail.com">Email</a></li>
+          </ul>
+        </footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
